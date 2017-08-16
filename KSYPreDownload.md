@@ -4,6 +4,9 @@ KSY Android HttpCache模块提供了预缓存功能, 该功能主要目标是在
 #### 版本要求
 AndroidHttpCache版本: v1.2.0及以上版本
 
+#### 说明
+1. 不支持``HLS``的预缓存功能
+
 #### 基本接口
 SDK提供两个API, 建议调用``startPreDownload``开始预缓存之后应调用``stopPreDownload``停止预缓存
 ```java
