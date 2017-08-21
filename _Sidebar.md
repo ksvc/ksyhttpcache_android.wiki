@@ -7,6 +7,7 @@
 ## 2. 进阶使用
 * [[缓存说明|cachePolicy]]
 * [[http-flv直播缓存|http_flv_live]]
+* [[预缓存|KSYPreDownload]]
 
 ## 3. [联系我们](http://www.ksyun.com)
 
