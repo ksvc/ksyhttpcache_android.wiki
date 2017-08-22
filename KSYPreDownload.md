@@ -1,13 +1,20 @@
-### 预缓存
-KSY Android HttpCache模块提供了预缓存功能, 该功能主要目标是在用户开始播放视频前就可以将视频预先缓存至本地
+## 预缓存
+KSY Android HttpCache模块提供了预缓存功能, 该功能主要目标是在用户开始播放视频前就可以将视频预先缓存至本地。
 
-#### 版本要求
+预缓存能更快加速开播，推荐短视频列表播放中使用该功能。
+
+### 1. 功能说明
+* 版本要求
 AndroidHttpCache版本: v1.2.0及以上版本
 
-#### 说明
-1. 不支持``HLS``的预缓存功能
+* 不支持的情况
+不支持``HLS``的预缓存功能
 
-#### 基本接口
+* 特殊逻辑
+由预缓存发起的下载任务，只能由预缓存接口关闭。
+播放器关闭播放，并不会中断下载行为。
+
+### 2. 基本接口
 SDK提供两个API, 建议调用``startPreDownload``开始预缓存之后应调用``stopPreDownload``停止预缓存
 ```java
 /**
@@ -23,7 +30,7 @@ public void startPreDownload(String url)
 public void stopPreDownload(String url)
 ```
 
-#### 使用示例
+### 3. 使用示例
 ```java
 private KSYProxyService mProxyService;
 
