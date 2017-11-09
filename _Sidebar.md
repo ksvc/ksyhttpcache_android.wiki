@@ -2,6 +2,7 @@
 
 ## 1. 基本使用说明
 * [[快速集成|integragrate]]
+* [[Gradle引用|useGradle]]
 * [[API说明|api]]
 
 ## 2. 进阶使用
